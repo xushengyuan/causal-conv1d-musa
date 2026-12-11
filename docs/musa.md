@@ -55,8 +55,8 @@ mcc --version
 ## 4. 快速开始
 
 ```bash
-git clone <this-fork-url> causal-conv1d
-cd causal-conv1d
+git clone https://github.com/xushengyuan/causal-conv1d-musa.git
+cd causal-conv1d-musa
 bash build_musa.sh
 ```
 
@@ -269,8 +269,13 @@ pytest tests/test_causal_conv1d.py -q
 
 ## 10. 与上游同步
 
+本 fork 的 remote 约定：`origin` 指向 fork，`upstream` 指向上游原始仓库。
+
 ```bash
+# 首次配置（克隆自本 fork 时 origin 已正确）
 git remote add upstream https://github.com/Dao-AILab/causal-conv1d.git
+
+# 同步上游
 git fetch upstream
 git merge upstream/main          # 解决冲突：优先保留 MUSA 相关新增文件
 bash build_musa.sh               # 重新生成 csrc_musa/ 并验证

@@ -37,8 +37,8 @@ Other MUSA SDK / `torch_musa` versions should work; only the arch flag
 Activate the Python environment that has the MUSA build of PyTorch, then run:
 
 ```bash
-git clone <this-fork-url> causal-conv1d
-cd causal-conv1d
+git clone https://github.com/xushengyuan/causal-conv1d-musa.git
+cd causal-conv1d-musa
 bash build_musa.sh
 ```
 
